@@ -1,0 +1,5 @@
+scenario,states_intersected,area_sq_mi,citizens_exposed,children_under5,cropland_soil_acres,forest_veg_acres,nhd_waterbodies
+5-Mile Evacuation Zone,IA,78.4,6858,396,34037,10496,1
+Core Topsoil Fallout (~148 mi2),IA,214.5,15246,858,91508,29740,2
+100-Mile Wind Plume (WSW),"IA, MO",2514.7,65399,3558,981517,408114,39
+100-Mile Radial Buffer (All-Dir),"IA, IL, MO",31365.3,1870546,108304,13567385,4229156,1337
