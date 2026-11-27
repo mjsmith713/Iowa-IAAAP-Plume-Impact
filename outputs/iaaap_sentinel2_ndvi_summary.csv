@@ -1,0 +1,5 @@
+ndvi_class,acres,pct_of_core_zone
+Open Water / Wetlands (NDVI < 0.10),53.4,0.2
+Bare Soil / Harvested Fields (0.10–0.25),2525.4,9.6
+Pasture / Moderate Crops (0.25–0.55),8778.2,33.2
+Dense Canopy / Active Crops (NDVI >= 0.55),15075.9,57.0
